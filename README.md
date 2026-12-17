@@ -11,7 +11,7 @@ RoboDrive is the host software for ROMOMO joint modules on Windows. It communica
 1. Download the latest `UsbToCanfd_Release_YYYYMMDD.zip` from [Releases](https://github.com/Roboparty/ROMOMO-GUI/releases).
 2. Install the USB-CANFD adapter driver on Windows 10/11 x64.
 3. Extract the zip, open the `UsbToCanfd_Release_YYYYMMDD/` directory, and double-click `UsbToCanfd.exe` to run.
-4. For usage instructions, see the [Host Software User Manual V1.1](docs/上位机使用手册_V1.1.docx) (2026-12, in Chinese).
+4. For usage instructions, see the [Host Software User Manual V1.1](docs/上位机使用手册_V1.1.docx) (2026-12).
 
 ## Package Contents
 
