@@ -1,0 +1,54 @@
+ROMOMO-GUI (UsbToCanfd) 软件许可协议 / Software License
+
+Copyright (c) 2026 RoboParty. 保留所有权利 / All rights reserved.
+
+本软件仅以编译后的二进制形式提供，不提供源代码。
+This software is provided in binary form only. Source code is not provided.
+
+1. 授权使用 / Grant
+   RoboParty 授予您免费的、非独占的、不可转让的许可，可以下载、安装和使用本软件，
+   用于调试、配置和测试 ROMOMO 关节模组及相关产品。
+   RoboParty grants you a free, non-exclusive, non-transferable license to download,
+   install and use this software to debug, configure and test ROMOMO joint modules and
+   related products.
+
+2. 分发 / Redistribution
+   您可以以完整、未经修改的形式（包括本许可文件）再分发本软件，
+   例如随 ROMOMO 模组一起提供给最终用户，但不得单独出售本软件。
+   You may redistribute this software only in its complete, unmodified form, including
+   this license file (for example, together with ROMOMO modules supplied to end users).
+   You may not sell this software on its own.
+
+3. 限制 / Restrictions
+   除适用法律明确允许的情况外，您不得对本软件进行反编译、反汇编、逆向工程或修改。
+   Except to the extent expressly permitted by applicable law, you may not decompile,
+   disassemble, reverse engineer or modify this software.
+
+4. 免责声明 / Disclaimer
+   本软件按“原样”提供，不附带任何明示或默示的担保，包括但不限于适销性、
+   特定用途适用性及不侵权的担保。在任何情况下，RoboParty 均不对因使用或无法使用
+   本软件而产生的任何损害（包括设备损坏）承担责任。
+   THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL ROBOPARTY BE LIABLE FOR ANY
+   CLAIM, DAMAGES (INCLUDING DAMAGE TO HARDWARE) OR OTHER LIABILITY ARISING FROM THE USE
+   OF, OR INABILITY TO USE, THIS SOFTWARE.
+
+5. 第三方组件 / Third-party components
+   本软件附带的以下第三方组件不受本协议约束，而遵循各自的许可：
+   The following bundled third-party components are not covered by this license and are
+   subject to their own licenses:
+
+   - Qt 6 (Qt6*.dll 及插件目录 / and plugin directories)
+     GNU Lesser General Public License v3 (LGPL-3.0), (c) The Qt Company Ltd.
+     https://www.qt.io/licensing  ·  https://www.gnu.org/licenses/lgpl-3.0.html
+     Qt 库以动态链接方式使用，您可以用兼容版本的 Qt 库替换这些 DLL。
+     Qt is dynamically linked; you may replace these DLLs with compatible Qt builds.
+   - ZLG CAN 接口库 / ZLG CAN interface library (zlgcan.dll, kerneldlls/)
+     专有软件，版权归广州致远电子股份有限公司所有 / Proprietary, (c) Guangzhou ZLG
+     Electronics Co., Ltd.
+   - MinGW-w64 运行库 / runtime (libgcc_s_seh-1.dll, libstdc++-6.dll,
+     libwinpthread-1.dll): GPL-3.0 with GCC Runtime Library Exception / MIT-style.
+   - Microsoft Visual C++ 2013 运行库 / Redistributable (msvcp120.dll, msvcr120.dll)
+     及 / and D3Dcompiler_47.dll: Microsoft Software License Terms.
+   - opengl32sw.dll (Mesa llvmpipe): MIT License.

@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+._*
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# 压缩包（发布包以 zip 形式上传到 GitHub Releases，不提交进仓库）
+*.zip
+*.7z
+*.rar
+
+# 本地解压的发布包目录（发布包以 zip 形式放在 GitHub Releases）
+UsbToCanfd_Release_*/
