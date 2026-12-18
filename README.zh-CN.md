@@ -11,7 +11,7 @@
 1. 到 [Releases](https://github.com/Roboparty/ROMOMO-GUI/releases) 下载最新的 `UsbToCanfd_Release_YYYYMMDD.zip`。
 2. 在 Windows 10/11 x64 上安装 USB-CANFD 适配器驱动。
 3. 解压 zip，进入 `UsbToCanfd_Release_YYYYMMDD/` 目录，双击 `UsbToCanfd.exe` 运行。
-4. 使用方法见 [上位机使用手册 V1.1](docs/上位机使用手册_V1.1.docx)（2026-12）。
+4. 使用方法见 [上位机使用手册 V1.1](docs/RoboDrive_User_Manual_V1.1.zh-CN.docx)（2026-12）。
 
 ## 发布包内容
 
